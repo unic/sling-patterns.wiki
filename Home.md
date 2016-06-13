@@ -1,9 +1,10 @@
 # sling-patterns a pattern library for Sling (AEM)
 ## Goal
-Provide a pattern library similar http://corej2eepatterns.com/ and the famous GoF Design Patterns.
+Provide a pattern library similar http://corej2eepatterns.com/ and the famous _Design Patterns_.
 
 #About patterns
 Patterns are a structured way to document solutions for recurring problems. The main benefit of patterns, is that they help recognize known and solved problems and the matching solution. The names defined for each pattern simplify communication.
+Patterns are based on _A pattern language_ C. Alexander et al. 1977 and won over the software industry with _Design Patterns_ by the gang of four.
 
 #Structure to document a pattern
 Each pattern will contain the following properties and chapters.
